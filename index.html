@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PersonalityChat — Animated Flow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">PersonalityChat</div>
+    </header>
+
+    <main class="stage">
+      <!-- Left: Avatar & conversation -->
+      <section class="avatar-area">
+        <div class="avatar-card">
+          <div id="avatar" class="avatar">
+            <div class="face">
+              <div class="eye left"></div>
+              <div class="eye right"></div>
+              <div id="mouth" class="mouth"></div>
+            </div>
+          </div>
+          <div id="bubble" class="speech-bubble">Hi — I'll ask you a few friendly questions. Ready?</div>
+          <div class="controls">
+            <button id="voiceToggle" title="Toggle voice">🔊</button>
+            <button id="micToggle" title="Speak instead of tapping">🎤</button>
+            <button id="restart" title="Restart">↻ Restart</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: floating options and progress -->
+      <aside class="action-area">
+        <div class="card status">
+          <div class="progress">Question <span id="qIndex">1</span>/<span id="qTotal">5</span></div>
+          <div class="mood" id="mood">🙂</div>
+        </div>
+
+        <div id="optionsZone" class="options-zone">
+          <!-- floating option buttons appended here -->
+        </div>
+
+        <div id="resultPanel" class="result-panel hidden">
+          <h3>Your Personality Snapshot</h3>
+          <div id="summary"></div>
+          <div id="advice"></div>
+          <button id="downloadBtn">Save Summary</button>
+        </div>
+      </aside>
+    </main>
+
+    <div id="floatZone" class="float-zone" aria-hidden="true"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
